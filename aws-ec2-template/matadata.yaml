@@ -1,0 +1,4 @@
+name: aws-ec2-best-practice
+cloud: aws
+version: v1.0
+description: Secure EC2 provisioning with VPC, SG, IAM

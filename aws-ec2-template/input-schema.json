@@ -1,0 +1,6 @@
+{
+  "region": { "type": "string", "required": true },
+  "instance_count": { "type": "number", "min": 1, "max": 10 },
+  "instance_type": { "type": "string" },
+  "ssh_key_name": { "type": "string" }
+}
